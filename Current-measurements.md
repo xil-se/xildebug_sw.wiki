@@ -14,11 +14,15 @@ delta: 0.340
 I = dV / R:  0.340 / 4.0 (1,1 setting) = 0.085 A
 
 
-ADC values are off. Unit has bad soldering of 0R resisistor. Measurements are with extra 3.3v wire hooked in to VDDA.
+ADC values are off. Unit has bad soldering of 0R resisistor.
+Measurements are made with extra 3.3v wire hooked in to VDDA.
+
 V_IN:  33346
 V_OUT: 38196
 
-VREF measured to be 3.356V
+VREF measured by multimeter to be 3.356V
+
+Actual voltage = (ADC_value / UINT16_MAX) * VREF * 2.0 (because of voltage divider)
 
 In [66]: (38196/65536) * 3.356 * 2.0
 Out[66]: 3.91191943359375
