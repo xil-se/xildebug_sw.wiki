@@ -1,5 +1,7 @@
 ```
 Voltage measurements on unit #1.
+R1 = 33k (measured to 33.33k)
+R2 = 10k (measured to 9.9k)
 Voltage on 5V rail: 5.071 (battery, very stable)
 
 pot   voltage
