@@ -40,4 +40,12 @@ Out[69]: 340
 
 Diff is way too large. Why?
 
+# Measured with multimeter on the voltage divider
+In [74]: 1.991 * 2 - 1.831 * 2
+Out[74]: 0.320
+
+There is quite a lot of error but it's still within a reasonable range.
+320 vs 340, instead of 496 - wtf. ADC impedance messing things up?
+
+
 ```
